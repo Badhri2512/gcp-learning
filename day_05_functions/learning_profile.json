@@ -1,0 +1,22 @@
+{
+    "name": "Badhri",
+    "contact": {
+        "email": "badhri@example.com"
+    },
+    "education": {
+        "degree": "BSc Aerospace Engineering"
+    },
+    "installed_tools": {
+        "python": true,
+        "vscode": true,
+        "git": true
+    },
+    "skills": [
+        "Python",
+        "Git",
+        "VS Code"
+    ],
+    "progress": {
+        "current_day": 7
+    }
+}
