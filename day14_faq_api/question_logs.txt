@@ -1,0 +1,3 @@
+Question: what is python
+Answer: Python is a beginner-friendly programming language used for automation, web apps, data work and AI projects.
+---

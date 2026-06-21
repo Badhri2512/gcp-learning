@@ -1,0 +1,34 @@
+[
+  {
+    "question": "what is python",
+    "answer": "Python is a beginner-friendly programming language used for automation, web apps, data work and AI projects."
+  },
+  {
+    "question": "what is api",
+    "answer": "An API is a way for one software system to communicate with another software system."
+  },
+  {
+    "question": "what is gcp",
+    "answer": "GCP means Google Cloud Platform. It provides cloud services such as compute, storage, databases and analytics."
+  },
+  {
+    "question": "what is postman",
+    "answer": "Postman is a tool used to test APIs by sending requests and checking responses."
+  },
+  {
+    "question": "what is fastapi",
+    "answer": "FastAPI is a modern Python web framework for building APIs quickly with automatic documentation."
+  },
+  {
+    "question": "what is uvicorn",
+    "answer": "Uvicorn is a lightning-fast ASGI server used to run FastAPI applications."
+  },
+  {
+    "question": "what is json",
+    "answer": "JSON (JavaScript Object Notation) is a lightweight data format used to exchange data between systems."
+  },
+  {
+    "question": "what is cloud computing",
+    "answer": "Cloud computing means using servers and services over the internet instead of running everything on your own laptop."
+  }
+]
