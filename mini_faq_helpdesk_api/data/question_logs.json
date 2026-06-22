@@ -1,0 +1,16 @@
+[
+  {
+    "timestamp": "2026-06-22T23:24:25.120785",
+    "student_name": "Arun",
+    "question": "What is a dictionary?",
+    "status": "answered",
+    "matched_faq_id": "FAQ001"
+  },
+  {
+    "timestamp": "2026-06-22T23:24:44.565747",
+    "student_name": "Arun",
+    "question": "How to deploy to production?",
+    "status": "ticket_created",
+    "ticket_id": "TCKT-0001"
+  }
+]
