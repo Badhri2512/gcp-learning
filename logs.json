@@ -1,0 +1,26 @@
+[
+    {
+        "question": "How do I apply leave?",
+        "answer": "Apply leave in the HR portal.",
+        "next_action": "answer_user",
+        "created_at": "2026-06-26T21:56:27.103206"
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Python is a beginner-friendly programming language.",
+        "next_action": "answer_user",
+        "created_at": "2026-06-26T21:56:27.103974"
+    },
+    {
+        "question": "Who is my manager?",
+        "answer": "Escalation needed for question: Who is my manager?",
+        "next_action": "escalate",
+        "created_at": "2026-06-26T21:56:27.119009"
+    },
+    {
+        "question": "What is onboarding?",
+        "answer": "Escalation needed for question: What is onboarding?",
+        "next_action": "escalate",
+        "created_at": "2026-06-26T21:56:27.134331"
+    }
+]

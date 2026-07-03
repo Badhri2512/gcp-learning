@@ -1,0 +1,66 @@
+[
+  {
+    "day": 1,
+    "topic": "Environment setup",
+    "completed": true,
+    "score": 85,
+    "tasks": ["Install Python", "Install VS Code", "Run hello.py"],
+    "mentor_remarks": "Good start"
+  },
+  {
+    "day": 2,
+    "topic": "Variables and data types",
+    "completed": true,
+    "score": 90,
+    "tasks": ["Practice int, float, string", "Type conversion"],
+    "mentor_remarks": "Excellent"
+  },
+  {
+    "day": 3,
+    "topic": "Conditions and loops",
+    "completed": false,
+    "score": 55,
+    "tasks": ["if/elif/else", "for loop"],
+    "mentor_remarks": "Needs practice"
+  },
+  {
+    "day": 4,
+    "topic": "Lists and tuples",
+    "completed": true,
+    "score": 78,
+    "tasks": ["List methods", "Indexing"],
+    "mentor_remarks": "Good"
+  },
+  {
+    "day": 5,
+    "topic": "Dictionaries",
+    "completed": true,
+    "score": 82,
+    "tasks": ["Dictionary operations", "Nested dicts"],
+    "mentor_remarks": "Good"
+  },
+  {
+    "day": 6,
+    "topic": "JSON files",
+    "completed": false,
+    "score": 40,
+    "tasks": ["Read/Write JSON", "json module"],
+    "mentor_remarks": "Revise thoroughly"
+  },
+  {
+    "day": 7,
+    "topic": "Functions",
+    "completed": true,
+    "score": 88,
+    "tasks": ["Define functions", "Return values"],
+    "mentor_remarks": "Great"
+  },
+  {
+    "day": 8,
+    "topic": "VS Code workflow",
+    "completed": false,
+    "score": 60,
+    "tasks": ["Terminal", "Debugging"],
+    "mentor_remarks": "Needs practice"
+  }
+]

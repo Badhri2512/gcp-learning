@@ -1,0 +1,10 @@
+[
+  {
+    "question": "what is python",
+    "answer": "Python is a programming language used for automation, web apps and AI."
+  },
+  {
+    "question": "what is api",
+    "answer": "API allows two software systems to communicate."
+  }
+]

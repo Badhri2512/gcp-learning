@@ -1,0 +1,44 @@
+[
+    {
+        "id": "faq_001",
+        "intent": "leave_policy",
+        "question": "How do I apply for leave?",
+        "answer": "Submit leave request through the HR portal.",
+        "tags": ["leave", "vacation", "timeoff"]
+    },
+    {
+        "id": "faq_002",
+        "intent": "payroll",
+        "question": "When is payday?",
+        "answer": "Payday is on the 25th of every month.",
+        "tags": ["salary", "payment", "pay"]
+    },
+    {
+        "id": "faq_003",
+        "intent": "training",
+        "question": "How do I access training resources?",
+        "answer": "Access training through the learning management system.",
+        "tags": ["learning", "course", "development"]
+    },
+    {
+        "id": "faq_004",
+        "intent": "onboarding",
+        "question": "What documents are needed for onboarding?",
+        "answer": "Submit ID, bank details, and signed contract.",
+        "tags": ["newhire", "joining", "document"]
+    },
+    {
+        "id": "faq_005",
+        "intent": "benefits",
+        "question": "What are my health benefits?",
+        "answer": "You have comprehensive health insurance coverage.",
+        "tags": ["insurance", "health", "medical"]
+    },
+    {
+        "id": "faq_006",
+        "intent": "wfh_policy",
+        "question": "Can I work from home?",
+        "answer": "Yes, with manager approval and a signed WFH agreement.",
+        "tags": ["remote", "workfromhome", "flexible"]
+    }
+]

@@ -1,0 +1,44 @@
+[
+    {
+        "id": "faq_001",
+        "intent": "leave_policy",
+        "question": "How do I apply leave?",
+        "answer": "Apply leave through the HR portal.",
+        "tags": ["leave", "absence", "time off"]
+    },
+    {
+        "id": "faq_002",
+        "intent": "training_help",
+        "question": "where is my training plan?",
+        "answer": "Open the learning portal and check My Learning.",
+        "tags": ["training", "learning", "course"]
+    },
+    {
+        "id": "faq_003",
+        "intent": "payslip",
+        "question": "How can I get my payslip?",
+        "answer": "Download your payslip from the payroll portal.",
+        "tags": ["salary", "payment", "pay"]
+    },
+    {
+        "id": "faq_004",
+        "intent": "onboarding",
+        "question": "What is the onboarding process?",
+        "answer": "Complete paperwork, attend orientation, and meet your team.",
+        "tags": ["new hire", "joining", "orientation"]
+    },
+    {
+        "id": "faq_005",
+        "intent": "password_reset",
+        "question": "How do I reset my password?",
+        "answer": "Use the 'Forgot Password' link on the login page.",
+        "tags": ["password", "login", "security"]
+    },
+    {
+        "id": "faq_006",
+        "intent": "benefits",
+        "question": "What are the health benefits?",
+        "answer": "You have comprehensive health insurance coverage.",
+        "tags": ["insurance", "health", "medical"]
+    }
+]

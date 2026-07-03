@@ -1,0 +1,22 @@
+[
+  {
+    "question": "How do I apply leave?",
+    "answer": "Apply leave in the HR portal."
+  },
+  {
+    "question": "Where is my training plan?",
+    "answer": "Open the learning portal."
+  },
+  {
+    "question": "What is Python?",
+    "answer": "Python is a beginner-friendly programming language."
+  },
+  {
+    "question": "What is FastAPI?",
+    "answer": "FastAPI is a Python framework for building APIs quickly."
+  },
+  {
+    "question": "What is Git?",
+    "answer": "Git is a version control tool for tracking code changes."
+  }
+]

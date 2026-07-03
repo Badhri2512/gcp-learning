@@ -1,0 +1,117 @@
+{
+    "student": {
+        "name": "Badhri Sambath",
+        "target_role": "Junior Python Developer",
+        "start_date": "2026-06-01",
+        "total_days": 30
+    },
+    "skills": [
+        "Python",
+        "Git",
+        "FastAPI",
+        "GCP",
+        "AI Agents"
+    ],
+    "daily_tasks": [
+        {
+            "day": 1,
+            "topic": "Tech Setup",
+            "status": "completed",
+            "score": 85,
+            "mentor_remarks": "Good setup, all tools installed",
+            "task_id": "day-1",
+            "skill_area": "Python",
+            "screenshots": []
+        },
+        {
+            "day": 2,
+            "topic": "Variables and Data Types",
+            "status": "completed",
+            "score": 78,
+            "mentor_remarks": "Needs more practice with dictionaries",
+            "task_id": "day-2",
+            "skill_area": "Python",
+            "screenshots": []
+        },
+        {
+            "day": 3,
+            "topic": "Conditions",
+            "status": "completed",
+            "score": 82,
+            "mentor_remarks": "Good understanding of if/else",
+            "task_id": "day-3",
+            "skill_area": "Python",
+            "screenshots": []
+        },
+        {
+            "day": 4,
+            "topic": "Loops",
+            "status": "completed",
+            "score": 75,
+            "mentor_remarks": "Needs practice with nested loops",
+            "task_id": "day-4",
+            "skill_area": "Python",
+            "screenshots": []
+        },
+        {
+            "day": 5,
+            "topic": "Functions",
+            "status": "completed",
+            "score": 80,
+            "mentor_remarks": "NEEDS IMPROVEMENT - functions concept weak",
+            "task_id": "day-5",
+            "skill_area": "Python",
+            "screenshots": []
+        },
+        {
+            "day": 6,
+            "topic": "Complex Dictionaries",
+            "status": "completed",
+            "score": 88,
+            "mentor_remarks": "Excellent work with nested structures",
+            "task_id": "day-6",
+            "skill_area": "Python",
+            "screenshots": []
+        },
+        {
+            "day": 7,
+            "topic": "JSON and Files",
+            "status": "completed",
+            "score": 80,
+            "mentor_remarks": "Good understanding of file I/O",
+            "task_id": "day-7",
+            "skill_area": "Python",
+            "screenshots": []
+        },
+        {
+            "day": 8,
+            "topic": "VS Code Workflow",
+            "status": "completed",
+            "score": 90,
+            "mentor_remarks": "Perfect workflow established",
+            "task_id": "day-8",
+            "skill_area": "Python",
+            "screenshots": []
+        },
+        {
+            "day": 9,
+            "topic": "Git Basics",
+            "status": "in_progress",
+            "score": 0,
+            "mentor_remarks": "Started but not completed",
+            "task_id": "day-9",
+            "skill_area": "Python",
+            "screenshots": []
+        },
+        {
+            "day": 10,
+            "topic": "GitHub Copilot",
+            "status": "pending",
+            "score": 0,
+            "mentor_remarks": "Not started",
+            "task_id": "day-10",
+            "skill_area": "Python",
+            "screenshots": []
+        }
+    ]
+}

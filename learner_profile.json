@@ -1,0 +1,35 @@
+{
+  "name": "Arun",
+  "role_target": "Junior Python / AI Agent Developer",
+  "completed_days": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+  ],
+  "scores": {
+    "python_basics": 78,
+    "git": 65,
+    "fastapi": 0,
+    "agent_design": 0
+  },
+  "skills": [
+    "python",
+    "vscode",
+    "git"
+  ],
+  "mentor_notes": [
+    {
+      "day": 5,
+      "note": "Needs more practice in functions"
+    },
+    {
+      "day": 8,
+      "note": "Good VS Code discipline"
+    }
+  ]
+}

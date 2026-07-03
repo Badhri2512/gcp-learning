@@ -1,0 +1,98 @@
+[
+    {
+        "question": "How do I apply leave?",
+        "answer": "Apply leave in the HR portal.",
+        "next_action": "answer_user",
+        "created_at": "2026-06-26T21:53:33.743617"
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Open the learning portal.",
+        "next_action": "answer_user",
+        "created_at": "2026-06-26T21:53:33.744524"
+    },
+    {
+        "question": "Who is my manager?",
+        "answer": "Open the learning portal.",
+        "next_action": "answer_user",
+        "created_at": "2026-06-26T21:53:33.760446"
+    },
+    {
+        "question": "What is onboarding?",
+        "answer": "Open the learning portal.",
+        "next_action": "answer_user",
+        "created_at": "2026-06-26T21:53:33.778039"
+    },
+    {
+        "question": "How do I apply leave?",
+        "answer": "Apply leave in the HR portal.",
+        "next_action": "answer_user",
+        "created_at": "2026-06-26T21:55:05.639248"
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Python is a beginner-friendly programming language.",
+        "next_action": "answer_user",
+        "created_at": "2026-06-26T21:55:05.640084"
+    },
+    {
+        "question": "Who is my manager?",
+        "answer": "Open the learning portal.",
+        "next_action": "answer_user",
+        "created_at": "2026-06-26T21:55:05.666906"
+    },
+    {
+        "question": "What is onboarding?",
+        "answer": "Python is a beginner-friendly programming language.",
+        "next_action": "answer_user",
+        "created_at": "2026-06-26T21:55:05.684772"
+    },
+    {
+        "question": "How do I apply leave?",
+        "answer": "Apply leave in the HR portal.",
+        "next_action": "answer_user",
+        "created_at": "2026-06-26T21:57:38.661487"
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Python is a beginner-friendly programming language.",
+        "next_action": "answer_user",
+        "created_at": "2026-06-26T21:57:38.681313"
+    },
+    {
+        "question": "Who is my manager?",
+        "answer": "Escalation needed for question: Who is my manager?",
+        "next_action": "escalate",
+        "created_at": "2026-06-26T21:57:38.704179"
+    },
+    {
+        "question": "What is onboarding?",
+        "answer": "Escalation needed for question: What is onboarding?",
+        "next_action": "escalate",
+        "created_at": "2026-06-26T21:57:38.723622"
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Python is a beginner-friendly programming language.",
+        "next_action": "answer_user",
+        "created_at": "2026-06-26T22:05:55.475950"
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Python is a beginner-friendly programming language.",
+        "next_action": "answer_user",
+        "created_at": "2026-06-26T22:07:11.472408"
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Python is a beginner-friendly programming language.",
+        "next_action": "answer_user",
+        "created_at": "2026-06-26T22:08:49.969868"
+    },
+    {
+        "question": "What is Python?",
+        "answer": "Python is a beginner-friendly programming language.",
+        "next_action": "answer_user",
+        "created_at": "2026-06-26T22:08:59.651058"
+    }
+]

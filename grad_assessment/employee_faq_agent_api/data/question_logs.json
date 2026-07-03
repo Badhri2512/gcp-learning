@@ -1,0 +1,18 @@
+[
+  {
+    "timestamp": "2026-06-28T16:12:23.193765",
+    "question": "How do I apply leave?",
+    "intent": "leave_policy",
+    "answer": "Apply leave through the HR portal.",
+    "confidence": "high",
+    "next_action": "answer_user"
+  },
+  {
+    "timestamp": "2026-06-28T16:12:29.230897",
+    "question": "What is my salary?",
+    "intent": "payslip",
+    "answer": "Download your payslip from the payroll portal.",
+    "confidence": "medium",
+    "next_action": "answer_user"
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "FAQ001",
+    "category": "python",
+    "question": "What is a dictionary?",
+    "answer": "A dictionary stores data as key-value pairs.",
+    "keywords": ["dictionary", "dict", "key", "value"]
+  },
+  {
+    "id": "FAQ002",
+    "category": "python",
+    "question": "How to create a list?",
+    "answer": "Use square brackets: my_list = [1, 2, 3]",
+    "keywords": ["list", "create", "brackets"]
+  },
+  {
+    "id": "FAQ003",
+    "category": "git",
+    "question": "What is a commit?",
+    "answer": "A commit is a snapshot of your repository at a point in time.",
+    "keywords": ["commit", "snapshot", "repository"]
+  }
+]

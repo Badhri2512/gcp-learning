@@ -1,0 +1,26 @@
+{
+  "total_days": 8,
+  "completed_days": 5,
+  "pending_days": 3,
+  "average_score": 72.2,
+  "learning_status": "Good",
+  "lowest_score_day": {
+    "day": 6,
+    "topic": "JSON files",
+    "score": 40
+  },
+  "pending_topics": [
+    {
+      "day": 3,
+      "topic": "Conditions and loops"
+    },
+    {
+      "day": 6,
+      "topic": "JSON files"
+    },
+    {
+      "day": 8,
+      "topic": "VS Code workflow"
+    }
+  ]
+}

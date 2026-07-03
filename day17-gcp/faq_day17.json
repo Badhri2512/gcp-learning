@@ -1,0 +1,5 @@
+{
+  "id": "FAQ001",
+  "question": "What is Cloud Storage?",
+  "answer": "Cloud Storage is used to store files as objects inside buckets."
+}
